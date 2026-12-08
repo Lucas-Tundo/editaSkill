@@ -13,9 +13,13 @@ painel e sem escolhas: manda o vídeo, ela corta e edita.
 
 Entrega `render/reel-v1.mp4` verificado (`VERIFY.md`, folha de quadros, zona segura, LUFS) e itera a pedido.
 
+Skill original de [Felpborges/skill-reel](https://github.com/Felpborges/skill-reel).
+
 ## Instalar
 ```bash
-git clone https://github.com/Felpborges/skill-reel.git ~/.claude/skills/reel
+git clone https://github.com/Lucas-Tundo/editaSkill.git /tmp/editaSkill
+mkdir -p ~/.claude/skills
+cp -R /tmp/editaSkill/skill-reel ~/.claude/skills/reel
 ```
 Depois, no Claude Code, é só mandar o vídeo e pedir "edita esse reel" (ou `/reel`).
 
